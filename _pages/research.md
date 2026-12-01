@@ -147,7 +147,7 @@ header:
             <li><a href="https://doi.org/10.1016/j.ijheatmasstransfer.2019.01.019">Lee &amp; Hwang, IJHMT 2019</a></li>
             <li><a href="https://arxiv.org/abs/2609.18026">Lee &amp; Wang, arXiv 2026 (MLegS)</a></li>
             <li><a href="https://web.stanford.edu/group/ctr/ResBriefs/2025/28_Lee">Lee, Song &amp; Lele, CTR 2025</a></li>
-            <li><a href="https://github.com/ucbCFD/MLegS">MLegS v1.1.3 (code)</a></li>
+            <li><a href="https://github.com/ucbCFD/MLegS">MLegS v1.1.4 (code)</a></li>
           </ul>
         </div>
       </div>
