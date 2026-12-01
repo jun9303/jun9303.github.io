@@ -225,8 +225,8 @@ scholar:
   source: ./
   bibliography: _bibliography/peer_reviewed.bib
   bibliography_template: bib_custom
-  sort_by: year
-  order: descending
+  sort_by: pubstatus, year, name
+  order: ascending, descending, ascending
   group_by: none
   locale: en
 
