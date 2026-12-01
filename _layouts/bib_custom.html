@@ -147,8 +147,12 @@
 {% endif %}
 {% assign pubtype_text = entry.pubtype | to_s | downcase %}
 {% if year_text != "" and month_abbr != "" %}
-  {% capture ym_paren %}({{ year_text }} {{ month_abbr }}){% endcapture %}
-  {% if day_num != "" %}
+  {% if pubtype_text == "peer_reviewed" %}
+    {% capture ym_paren %}({{ year_text }}){% endcapture %}
+  {% else %}
+    {% capture ym_paren %}({{ year_text }} {{ month_abbr }}){% endcapture %}
+  {% endif %}
+  {% if day_num != "" and pubtype_text != "peer_reviewed" %}
     {% capture ym_paren %}({{ year_text }} {{ month_abbr }} {{ day_num }}){% endcapture %}
   {% endif %}
   {% capture y_fullm_paren %}({{ year_text }}, {{ month_text }}){% endcapture %}
