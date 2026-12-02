@@ -1,7 +1,7 @@
 ---
 name: "Undergraduate Researcher"
-group: undergraduate
-order: 1
+group: placeholder
+order: 4
 role: "URECA or FYP student"
 image: /assets/images/bio-photo-placeholder-200x200.png
 placeholder: true

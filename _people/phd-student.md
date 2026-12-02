@@ -1,7 +1,7 @@
 ---
 name: "Prospective PhD Student"
-group: graduate
-order: 1
+group: placeholder
+order: 2
 role: "Joining August 2027"
 image: /assets/images/bio-photo-placeholder-200x200.png
 placeholder: true

@@ -1,7 +1,7 @@
 ---
 name: "MSc Dissertation Student"
-group: graduate
-order: 2
+group: placeholder
+order: 3
 role: "Current NTU MSc"
 image: /assets/images/bio-photo-placeholder-200x200.png
 placeholder: true

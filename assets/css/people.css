@@ -42,32 +42,6 @@
   text-underline-offset: 0.18em;
 }
 
-/* Group titles: title case, as typed in _data/people_groups.yml (no
-   text-transform, so "PhD" keeps its case). */
-.page__content .people-group__title {
-  margin: 3rem 0 1.25rem;
-  padding: 0;
-  border: 0;
-  color: var(--people-navy);
-  font-size: 1.25rem;
-  font-weight: 600;
-  line-height: 1.25;
-  text-align: center;
-  text-wrap: balance;
-}
-
-.page__content .people-group:first-child .people-group__title {
-  margin-top: 2.5rem;
-}
-
-/* Each group is its own row with a section heading like those on the
-   other pages: the theme's h2 size (1.563em), left-aligned. Its boxes stay
-   centred below it. */
-.page__content .people-group .people-group__title {
-  font-size: 1.563em;
-  text-align: left;
-}
-
 /* The theme gives spans, links, images and headings "transition: all
    0.2s". That also animates font sizes when the root size changes at a
    breakpoint, and people.js would measure the role lines and links in the
@@ -83,22 +57,6 @@
 }
 
 /* ---------- Groups and person boxes ---------- */
-
-/* Groups with one or two members (other than the PI) share a row on wide
-   screens, so the page does not stack single boxes one under another. */
-.page__content .people-groups {
-  display: flex;
-  flex-wrap: wrap;
-  column-gap: 2rem;
-}
-
-/* A group is a full-width row: title, then the list of boxes. */
-.page__content .people-group {
-  display: flex;
-  flex: 1 1 100%;
-  flex-direction: column;
-  min-width: 0;
-}
 
 .page__content .people-grid {
   display: flex;

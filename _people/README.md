@@ -13,7 +13,9 @@ Front matter:
   name           shown under the photo and in the overlay
   slug           optional; sets the overlay link, e.g. slug: "jane-tan"
                  (lower case and dashes; keep it once links to it exist)
-  group          pi, postdoc, graduate or undergraduate (see _data/people_groups.yml)
+  group          one of the keys in _data/people_groups.yml (pi, postdoc, visiting,
+                 graduate, visiting-graduate, undergraduate, visiting-undergraduate,
+                 placeholder). The grid lists the groups in that order, with no headings.
   order          position inside the group (smaller first; optional)
   role           one short grey line under the name (about 20 characters)
   image          square photo, cropped to a circle

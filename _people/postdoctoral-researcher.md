@@ -1,6 +1,6 @@
 ---
 name: "Postdoctoral Researcher"
-group: postdoc
+group: placeholder
 order: 1
 role: "Via fellowships"
 image: /assets/images/bio-photo-placeholder-200x200.png

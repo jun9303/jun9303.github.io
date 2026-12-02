@@ -1,11 +1,12 @@
-# Groups on the People page, in display order.
-# Each person has one file in _people/ whose `group:` is one of these keys.
-# A group with no people is not shown.
+# Order of the People grid, top to bottom. The grid has no headings and no rows
+# per group: people are listed group by group in this order, then by "order"
+# inside a group. Each person has one file in _people/ whose `group:` is one of
+# these keys. A group with no people is skipped.
 - key: pi
-  title: "Principal Investigator"
 - key: postdoc
-  title: "Postdocs & Visiting Scholars"
+- key: visiting
 - key: graduate
-  title: "Graduate Students"
+- key: visiting-graduate
 - key: undergraduate
-  title: "Undergraduate Students"
+- key: visiting-undergraduate
+- key: placeholder
