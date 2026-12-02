@@ -1,5 +1,8 @@
-# The People grid, top to bottom: one row per group, no headings. Each person has
-# one file in _people/ whose `group:` is one of these keys; inside a row people
-# are sorted by "order", then file name. A group with no people is skipped.
+# The People grid, top to bottom: one row per group, each with its title as a
+# heading. Each person has one file in _people/ whose `group:` is one of these
+# keys; inside a row people are sorted by "order", then file name. A group with
+# no people is skipped.
 - key: pi
+  title: "Principal Investigator"
 - key: members
+  title: "Members"

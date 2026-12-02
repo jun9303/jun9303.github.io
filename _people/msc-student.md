@@ -2,7 +2,6 @@
 name: "MSc Dissertation Student"
 group: members
 order: 4
-role: "MSc student, NTU MAE"
 image: /assets/images/bio-photo-placeholder-200x200.png
 placeholder: true
 ---

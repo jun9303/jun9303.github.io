@@ -2,7 +2,7 @@
   People grid with overlay profiles.
   Data: one file per person in _people/ (see _people/README.md); groups
   and their order in _data/people_groups.yml. The grid has one row per
-  group (pi, then members), with no headings. The bio is the body of each person file.
+  group (pi, then members), each with its title as a heading. The bio is the body of each person file.
   Each person is a box with a round photo, a name and a grey role line.
   Placeholders (placeholder: true) get "| Open position" at the end of the
   role line. The overlay has the photo on the left, the name, role and bio
@@ -25,7 +25,10 @@
 {%- for people_group in site.data.people_groups -%}
 {%- assign group_key = people_group.key -%}
 {%- assign group_members = site.people | where: "group", group_key | sort: "order", "last" -%}
-{%- if group_members.size > 0 %}
+{%- if group_members.size > 0 -%}
+{%- assign people_group_id = people_group.title | default: group_key | slugify %}
+<section class="people-group people-group--{{ group_key }}" aria-labelledby="{{ people_group_id }}">
+<h2 id="{{ people_group_id }}" class="people-group__title">{{ people_group.title | default: group_key | escape }}</h2>
 <ul class="people-grid people-grid--{{ group_key }}">
 {%- for member in group_members -%}
 {%- include person-id.html slug=member.slug name=member.name -%}
@@ -107,5 +110,6 @@
 </li>
 {%- endfor %}
 </ul>
+</section>
 {%- endif -%}
 {%- endfor -%}

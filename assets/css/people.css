@@ -58,9 +58,20 @@
 
 /* ---------- Groups and person boxes ---------- */
 
-/* Space between the PI row and the members row. */
-.page__content .people-grid.people-grid--pi {
-  margin-bottom: 2.5rem;
+/* Row headings: the theme's h2 size (1.563em), left-aligned, as on the other pages.
+   Space between the rows. */
+.page__content .people-group + .people-group {
+  margin-top: 2.5rem;
+}
+.page__content .people-group__title {
+  margin: 0 0 1.25rem;
+  padding: 0;
+  border: 0;
+  color: var(--people-navy);
+  font-size: 1.563em;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: left;
 }
 
 .page__content .people-grid {
