@@ -1,12 +1,5 @@
-# Order of the People grid, top to bottom. The grid has no headings and no rows
-# per group: people are listed group by group in this order, then by "order"
-# inside a group. Each person has one file in _people/ whose `group:` is one of
-# these keys. A group with no people is skipped.
+# The People grid, top to bottom: one row per group, no headings. Each person has
+# one file in _people/ whose `group:` is one of these keys; inside a row people
+# are sorted by "order", then file name. A group with no people is skipped.
 - key: pi
-- key: postdoc
-- key: visiting
-- key: graduate
-- key: visiting-graduate
-- key: undergraduate
-- key: visiting-undergraduate
-- key: placeholder
+- key: members

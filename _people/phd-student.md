@@ -1,8 +1,8 @@
 ---
 name: "Prospective PhD Student"
-group: placeholder
-order: 2
-role: "Joining August 2027"
+group: members
+order: 3
+role: "PhD student, NTU MAE"
 image: /assets/images/bio-photo-placeholder-200x200.png
 placeholder: true
 ---

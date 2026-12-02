@@ -1,8 +1,8 @@
 ---
 name: "Postdoctoral Researcher"
-group: placeholder
-order: 1
-role: "Via fellowships"
+group: members
+order: 2
+role: "Postdoctoral scholar, NTU MAE"
 image: /assets/images/bio-photo-placeholder-200x200.png
 placeholder: false
 ---

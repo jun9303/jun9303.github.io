@@ -1,8 +1,8 @@
 ---
 name: "June Suk Kim"
-group: undergraduate
-order: 0
-role: "FYP student"
+group: members
+order: 1
+role: "Undergraduate (FYP), NTU MAE"
 image: /assets/images/bio-photo-june-suk-kim.png
 links:
   email: "mailto:A220093@e.ntu.edu.sg"

@@ -58,6 +58,11 @@
 
 /* ---------- Groups and person boxes ---------- */
 
+/* Space between the PI row and the members row. */
+.page__content .people-grid.people-grid--pi {
+  margin-bottom: 2.5rem;
+}
+
 .page__content .people-grid {
   display: flex;
   flex: 1 0 auto;

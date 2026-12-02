@@ -1,8 +1,8 @@
 ---
 name: "Undergraduate Researcher"
-group: placeholder
-order: 4
-role: "URECA or FYP student"
+group: members
+order: 5
+role: "Undergraduate (FYP/URECA), NTU MAE"
 image: /assets/images/bio-photo-placeholder-200x200.png
 placeholder: true
 ---
